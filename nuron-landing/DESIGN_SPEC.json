@@ -1,0 +1,466 @@
+{
+  "role": "Senior UI/UX designer and design system architect with expertise in SaaS landing page structures.",
+  "objective": "Analyzed the reference landing page (https://nuron.framer.website) and produced a professional design system and visual specification suitable for reproducing an equivalent landing with similar hierarchy, visual quality, spacing, and effectiveness without copying any literal text.",
+  "source_url": "https://nuron.framer.website",
+  "design_system": {
+    "branding": {
+      "purpose": "Modern SaaS / AI automation product",
+      "core_tone": "professional, solution-focused, trust-building",
+      "visual_goals": "clarity, conversion, information hierarchy"
+    },
+    "color_tokens": {
+      "primary": "#336290",
+      "primary_light": "#70A5C7",
+      "primary_dark": "#194175",
+      "secondary": "#194175",
+      "accent": "#B5E0F0",
+      "accent_light": "#B5E0F0",
+      "background_main": "#FFFFFF",
+      "background_sections": "#F0F7FA",
+      "background_dark": "#0F0D1A",
+      "neutral_dark": "#0F0D1A",
+      "neutral_mid": "#6B7280",
+      "neutral_light": "#E5E7EB",
+      "card_surface": "#FAFAFE",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "gradient_start": "#336290",
+      "gradient_end": "#B5E0F0"
+    },
+    "typography": {
+      "font_family": "Inter (sans-serif, modern, geometric)",
+      "fallback_stack": "system-ui, -apple-system, sans-serif",
+      "scale": {
+        "h1": {
+          "size": "clamp(2.5rem, 5vw, 4.5rem)",
+          "px_range": "40px → 72px",
+          "weight": 700,
+          "line_height": 1.08,
+          "letter_spacing": "-0.02em",
+          "usage": "Hero headline only"
+        },
+        "h2": {
+          "size": "clamp(1.875rem, 3.5vw, 3rem)",
+          "px_range": "30px → 48px",
+          "weight": 700,
+          "line_height": 1.15,
+          "letter_spacing": "-0.015em",
+          "usage": "Section titles"
+        },
+        "h3": {
+          "size": "clamp(1.25rem, 2vw, 1.5rem)",
+          "px_range": "20px → 24px",
+          "weight": 600,
+          "line_height": 1.3,
+          "letter_spacing": "-0.01em",
+          "usage": "Card titles, sub-section headings"
+        },
+        "body": {
+          "size": "1rem (16px)",
+          "weight": 400,
+          "line_height": 1.6,
+          "letter_spacing": "0",
+          "usage": "Standard body copy"
+        },
+        "body_lg": {
+          "size": "1.125rem (18px)",
+          "weight": 400,
+          "line_height": 1.7,
+          "letter_spacing": "0",
+          "usage": "Lead text, hero subtitle, section descriptions"
+        },
+        "caption": {
+          "size": "0.75rem (12px)",
+          "weight": 500,
+          "line_height": 1.5,
+          "letter_spacing": "0.05em",
+          "usage": "Small captions, labels"
+        },
+        "overline": {
+          "size": "0.75rem (12px)",
+          "weight": 600,
+          "line_height": 1.5,
+          "letter_spacing": "0.12em",
+          "text_transform": "uppercase",
+          "color": "#6C3AED",
+          "usage": "Section labels (e.g., SEAMLESS CREATION, FAQ)"
+        },
+        "button_text": {
+          "size": "0.9375rem (15px)",
+          "weight": 600,
+          "line_height": 1,
+          "letter_spacing": "0.01em",
+          "usage": "All button labels"
+        }
+      },
+      "hierarchy_rules": {
+        "desktop_1280_plus": "Full scale as defined above",
+        "tablet_768_1024": "H1 → ~48px, H2 → ~36px, body stays 16px",
+        "mobile_under_768": "H1 → ~40px, H2 → ~30px, H3 → ~20px, body 16px"
+      }
+    },
+    "spacing_system": {
+      "base_unit": "8px",
+      "tokens": {
+        "xs": "4px (0.25rem)",
+        "sm": "8px (0.5rem)",
+        "md": "16px (1rem)",
+        "lg": "24px (1.5rem)",
+        "xl": "32px (2rem)",
+        "2xl": "48px (3rem)",
+        "3xl": "64px (4rem)",
+        "4xl": "96px (6rem)",
+        "5xl": "128px (8rem)"
+      },
+      "section_padding": {
+        "desktop": "96px (6rem) top and bottom",
+        "tablet": "64px (4rem)",
+        "mobile": "48px (3rem)"
+      },
+      "page_margins": {
+        "desktop": "24px (1.5rem) horizontal",
+        "mobile": "16px (1rem) horizontal"
+      },
+      "inner_component_spacing": {
+        "tight": "8px — icon-to-label",
+        "normal": "16px — inside cards",
+        "loose": "24px — between cards in grids",
+        "section_gap": "40px — between sub-blocks in a section"
+      }
+    },
+    "layout": {
+      "grid_type": "12-column responsive CSS Grid",
+      "max_width": "1280px centered",
+      "container_padding": "24px horizontal",
+      "gutters": {
+        "desktop": "32px (2rem)",
+        "tablet": "24px (1.5rem)",
+        "mobile": "16px (1rem)"
+      },
+      "breakpoints": {
+        "sm": "640px",
+        "md": "768px",
+        "lg": "1024px",
+        "xl": "1280px",
+        "2xl": "1536px"
+      }
+    },
+    "components": [
+      "Navbar",
+      "Hero Section",
+      "Feature Cards",
+      "CTA Button Primary",
+      "CTA Button Secondary",
+      "Statistic Counter",
+      "Client Logos Grid",
+      "Testimonial Card",
+      "FAQ Accordion",
+      "Comparison Table",
+      "Contact Form",
+      "Section Header (overline + title + description)",
+      "Section Wrapper",
+      "Scroll Reveal Animation Wrapper",
+      "Footer"
+    ],
+    "component_guidelines": {
+      "buttons": {
+        "primary": {
+          "fill": "#6C3AED (primary)",
+          "text": "white, 15px, 600 weight",
+          "border_radius": "12px",
+          "padding": "px-6 py-3 (md), px-8 py-4 (lg), px-4 py-2 (sm)",
+          "shadow": "0 4px 15px rgba(108,58,237,0.35)",
+          "hover": "lighten to #8B5CF6",
+          "active": "scale(0.97)",
+          "transition": "all 300ms cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "secondary": {
+          "fill": "transparent",
+          "border": "1px solid #6C3AED",
+          "text": "#6C3AED, 15px, 600 weight",
+          "border_radius": "12px",
+          "hover": "background #6C3AED at 10% opacity",
+          "active": "scale(0.97)"
+        },
+        "ghost": {
+          "fill": "transparent",
+          "text": "#6B7280, 15px, 600 weight",
+          "hover": "text → primary, bg → #F5F3FF"
+        }
+      },
+      "cards": {
+        "background": "#FAFAFE (card surface)",
+        "border": "1px solid #E5E7EB",
+        "border_radius": "16px (1rem)",
+        "padding": "24px (1.5rem)",
+        "shadow_resting": "0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04)",
+        "shadow_hover": "0 10px 25px rgba(108,58,237,0.10), 0 4px 10px rgba(0,0,0,0.05)",
+        "hover_transform": "translateY(-4px)",
+        "transition": "box-shadow 300ms, transform 300ms"
+      },
+      "icons": {
+        "library": "Lucide React",
+        "default_size": "24px",
+        "stroke_width": "1.5px",
+        "feature_icon_container": "48px × 48px, rounded-xl, bg primary/10"
+      },
+      "inputs": {
+        "border": "1px solid #E5E7EB",
+        "border_radius": "8px (0.5rem)",
+        "padding": "16px horizontal, 12px vertical",
+        "font_size": "14px",
+        "focus_ring": "0 0 0 3px rgba(108,58,237,0.15)",
+        "focus_border": "#6C3AED",
+        "placeholder_color": "#6B7280 at 50% opacity"
+      },
+      "images": {
+        "border_radius": "16px (1rem)",
+        "object_fit": "cover",
+        "spacing_from_text": "16px minimum"
+      }
+    },
+    "border_radius": {
+      "buttons": "12px (0.75rem)",
+      "cards": "16px (1rem)",
+      "input_fields": "8px (0.5rem)",
+      "badges": "9999px (pill)",
+      "images": "16px (1rem)",
+      "modals": "24px (1.5rem)"
+    },
+    "shadows": {
+      "card_shadow": "0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04)",
+      "hover_shadow": "0 10px 25px rgba(51,98,144,0.15), 0 4px 10px rgba(0,0,0,0.05)",
+      "elevated": "0 20px 40px rgba(0,0,0,0.12)",
+      "button_glow": "0 4px 15px rgba(51,98,144,0.40)",
+      "input_focus": "0 0 0 3px rgba(51,98,144,0.15)"
+    },
+    "animations": {
+      "scroll_reveal": {
+        "type": "fade-up",
+        "distance": "30px",
+        "duration": "700ms",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "trigger": "20% element visible, fires once",
+        "stagger": "100ms between sibling items"
+      },
+      "hover_effects": {
+        "cards": "translateY(-4px) + shadow elevation",
+        "buttons": "color shift + scale(0.97) on press",
+        "links": "color transition to primary, 300ms"
+      },
+      "micro_interactions": {
+        "button_press": "scale(0.97) on active",
+        "icon_bounce": "translateY(-2px) on parent hover",
+        "accordion_chevron": "rotate(180deg) on expand, 300ms"
+      },
+      "global_transition": "300ms cubic-bezier(0.22, 1, 0.36, 1)"
+    }
+  },
+  "wireframe_structure": [
+    {
+      "section": "Navbar",
+      "id": "nav",
+      "layout": "Fixed top, full-width, glass-morphism (white/80 + backdrop-blur-xl)",
+      "structure": "Logo left (icon + wordmark) | Nav links center-right (6 links, 15px, 500w) | CTA buttons right (Ghost 'Log in' + Primary 'Get Started')",
+      "mobile": "Hamburger icon → slide-down overlay with stacked links + buttons",
+      "height": "64px (h-16)",
+      "z_index": "50"
+    },
+    {
+      "section": "Hero",
+      "id": "hero",
+      "layout": "Centered text block, full width",
+      "structure": [
+        "Badge pill (category label + description)",
+        "H1 headline with gradient-colored keyword",
+        "Subtitle paragraph (18-20px, muted)",
+        "Two CTA buttons side by side (Primary 'Start now' + Secondary 'Watch demo')",
+        "Trust bar: text + row of 5 brand logos (grayscale, 40% opacity)",
+        "Large hero illustration/dashboard preview (16:9 ratio, rounded-2xl, elevated shadow)"
+      ],
+      "padding_top": "112px (7rem) desktop / 96px mobile (accommodates fixed nav)",
+      "background": "Subtle radial gradient glow behind content (primary/10 → transparent)"
+    },
+    {
+      "section": "Detailed Feature Blocks",
+      "id": "features",
+      "layout": "3 blocks, each is a 2-column grid (text | image), alternating direction",
+      "structure_per_block": [
+        "Overline label (uppercase, primary color, 12px, 600w)",
+        "H2 title (bold, dark)",
+        "Body paragraph (18px, muted)",
+        "Secondary CTA button with arrow icon",
+        "Large illustration placeholder (4:3 ratio, rounded corners, gradient bg)"
+      ],
+      "spacing_between_blocks": "96px (6rem) desktop / 64px tablet",
+      "alternation": "Block 1: text-left image-right, Block 2: image-left text-right, Block 3: text-left image-right"
+    },
+    {
+      "section": "Features Grid (Capabilities)",
+      "id": "capabilities",
+      "layout": "Section header + 3×2 responsive card grid",
+      "background": "#F5F3FF (bg-section)",
+      "structure": [
+        "Overline: 'ONE TOOL FITS ALL'",
+        "H2: capability headline",
+        "Description paragraph",
+        "6 FeatureCards in grid (icon + title + description)"
+      ],
+      "grid": "3 columns desktop, 2 tablet, 1 mobile, 24px gap"
+    },
+    {
+      "section": "Stats / Metrics",
+      "id": "stats",
+      "layout": "Section header + 3-column stat counters + CTA",
+      "background": "white",
+      "structure": [
+        "Overline: 'TALKING NUMBERS'",
+        "H2: metrics headline",
+        "3 StatCounter components: value (gradient text, 4rem), label (semibold), description (muted)",
+        "Primary CTA button centered below"
+      ],
+      "stats": ["250K+ Automations Weekly", "4.9/5 Satisfaction", "98%+ Success Rate"]
+    },
+    {
+      "section": "Comparison Table",
+      "id": "compare",
+      "layout": "Section header + responsive table + CTA",
+      "background": "#F5F3FF",
+      "structure": [
+        "Overline: 'ODONTOFLOW COMPARED'",
+        "H2: differentiator headline",
+        "Table: 3 columns (Feature | Others | OdontoFlow) with 7 rows",
+        "Others column: red X icon + description",
+        "OdontoFlow column: green check + description (primary color text)",
+        "CTA button below table"
+      ]
+    },
+    {
+      "section": "Benefits (Why Choose)",
+      "id": "benefits",
+      "layout": "Section header + 3×2 feature card grid + CTA",
+      "background": "white",
+      "structure": [
+        "Overline: 'WHY CHOOSE US'",
+        "H2: benefits headline",
+        "6 FeatureCards (same component as capabilities, different content)",
+        "CTA button centered"
+      ]
+    },
+    {
+      "section": "Testimonials / Social Proof",
+      "id": "testimonials",
+      "layout": "Section header + 3-column testimonial card grid",
+      "background": "#F5F3FF",
+      "structure": [
+        "Overline: 'COMMUNITY FEEDBACK'",
+        "H2: testimonials headline",
+        "3 TestimonialCards: quote icon, 5-star rating, quote text (italic), name + role with separator"
+      ]
+    },
+    {
+      "section": "FAQ",
+      "id": "faq",
+      "layout": "Section header + single-column accordion (max-w-3xl centered)",
+      "background": "white",
+      "structure": [
+        "Overline: 'FAQ'",
+        "H2: questions headline",
+        "7 accordion items: question (semibold 18px) + answer (16px muted)",
+        "Chevron icon rotates 180° on expand",
+        "Smooth height animation on toggle"
+      ]
+    },
+    {
+      "section": "Contact Form",
+      "id": "contact",
+      "layout": "Section header + centered form card",
+      "background": "#F5F3FF",
+      "structure": [
+        "Overline: 'CONTACT'",
+        "H2: contact headline",
+        "Card with: Name + Surname (2-col), Email (full), Message (textarea), Submit button (full-width primary)"
+      ]
+    },
+    {
+      "section": "Final CTA",
+      "id": "cta",
+      "layout": "Full-width dark gradient band, centered text + buttons + illustration",
+      "background": "gradient from #1E1B4B via #5B21B6 to #1E1B4B",
+      "structure": [
+        "H2 (white): conversion headline",
+        "Subtitle (white/70)",
+        "Primary CTA (white bg, primary text) + Secondary (white border, white text)",
+        "Dashboard illustration preview (16:9, glass-morphism container)"
+      ],
+      "decorations": "Large blurred circles (primary/20 top-right, accent/10 bottom-left)"
+    },
+    {
+      "section": "Footer",
+      "id": "footer",
+      "layout": "4-column grid on dark background + bottom legal bar",
+      "background": "#0F0D1A",
+      "structure": [
+        "Col 1: Logo + tagline + email newsletter form (input + subscribe button)",
+        "Col 2: Page links (Features, Compare, Testimonials, FAQ, Contact)",
+        "Col 3: Social links (LinkedIn, GitHub, YouTube, Twitter)",
+        "Col 4: Contact info (email, phone, location with icons)",
+        "Bottom bar: copyright text left, legal links right, separated by border-top white/10"
+      ]
+    }
+  ],
+  "copywriting_style_guidelines": {
+    "headline_pattern": "Problem → Solution → Result (e.g., 'Automate anything in an instant')",
+    "body_text_tone": "concise, clear, trust-building, outcome-oriented, no jargon",
+    "cta_text_style": "strong action verbs with low friction ('Start now for free', 'Try for free', 'Start automating')",
+    "overline_style": "SHORT UPPERCASE LABEL — 2-3 words max describing the section category",
+    "social_proof_pattern": "Real metrics → User quotes → Brand logos",
+    "comparison_tone": "Factual differentiation without negative language toward competitors"
+  },
+  "output_requirements": {
+    "deliverables": [
+      "Design tokens (colors, typography, spacing) — src/lib/design-tokens.ts",
+      "Component library specs (Button, FeatureCard, Accordion, TestimonialCard, StatCounter, ScrollReveal, SectionHeader, SectionWrapper) — src/components/ui/",
+      "Responsive grid rules — globals.css with Tailwind v4 @theme tokens",
+      "Section-by-section wireframes — src/components/sections/ (Navbar, Hero, DetailedFeatures, FeaturesGrid, Stats, Comparison, Benefits, Testimonials, FAQ, Contact, CTA, Footer)",
+      "Animation rules — ScrollReveal component with Framer Motion",
+      "Implementation — Next.js 16 + TypeScript + Tailwind CSS v4 + Framer Motion + Lucide React"
+    ],
+    "tech_stack": {
+      "framework": "Next.js 16 (App Router, src directory)",
+      "language": "TypeScript",
+      "styling": "Tailwind CSS v4 with @theme inline tokens",
+      "animation": "Framer Motion (scroll reveal, hover, micro-interactions)",
+      "icons": "Lucide React (24px, 1.5px stroke weight)",
+      "font": "Inter via next/font/google"
+    },
+    "file_structure": {
+      "src/app/globals.css": "Design tokens as CSS custom properties + utility classes",
+      "src/app/layout.tsx": "Root layout with Inter font + metadata",
+      "src/app/page.tsx": "Landing page assembling all 12 sections in order",
+      "src/lib/design-tokens.ts": "Exported TypeScript constants for all design tokens",
+      "src/lib/utils.ts": "cn() class merge utility",
+      "src/components/ui/Button.tsx": "Primary + Secondary + Ghost button component",
+      "src/components/ui/SectionWrapper.tsx": "Consistent section padding + bg wrapper",
+      "src/components/ui/SectionHeader.tsx": "Overline + H2 + description header block",
+      "src/components/ui/FeatureCard.tsx": "Icon + title + description card",
+      "src/components/ui/Accordion.tsx": "Expandable FAQ accordion",
+      "src/components/ui/TestimonialCard.tsx": "Quote + rating + attribution card",
+      "src/components/ui/StatCounter.tsx": "Large metric display component",
+      "src/components/ui/ScrollReveal.tsx": "Framer Motion scroll-triggered animation wrapper",
+      "src/components/sections/Navbar.tsx": "Fixed navigation with mobile drawer",
+      "src/components/sections/HeroSection.tsx": "Hero with headline, CTAs, trust bar, illustration",
+      "src/components/sections/DetailedFeatures.tsx": "3 alternating text+image feature blocks",
+      "src/components/sections/FeaturesGrid.tsx": "6-card capabilities grid",
+      "src/components/sections/StatsSection.tsx": "3 stat counters with CTA",
+      "src/components/sections/ComparisonSection.tsx": "vs-competitors table",
+      "src/components/sections/BenefitsSection.tsx": "6-card why-choose grid",
+      "src/components/sections/TestimonialsSection.tsx": "3 testimonial cards",
+      "src/components/sections/FAQSection.tsx": "7-item accordion",
+      "src/components/sections/ContactSection.tsx": "Contact form in card",
+      "src/components/sections/CTASection.tsx": "Final conversion CTA block",
+      "src/components/sections/Footer.tsx": "4-column footer with newsletter"
+    }
+  }
+}
